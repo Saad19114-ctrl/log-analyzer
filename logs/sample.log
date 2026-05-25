@@ -1,0 +1,28 @@
+2024-03-15T14:23:01Z 192.168.1.42 GET /api/users 200 142ms
+2024-03-15T14:23:02Z 10.0.0.7 POST /api/login 401 89ms
+  2024-03-15T14:23:04Z 192.168.1.42 GET /api/users/12 200 53ms
+2024/03/15 14:23:03 172.16.0.1 GET /api/products 200 0.142s
+15-Mar-2024 14:23:01 10.0.0.9 GET /reports 500 1.2s
+1710512581 192.168.1.50 GET /metrics 200 45ms
+2024-03-15T14:23:10Z 192.168.1.11 GET /health - 12ms
+2024-03-15T14:23:11Z 192.168.1.12 GET /api/users 200
+2024-03-15T14:23:12Z 192.168.1.13 GET /api/users 200 120ms "Mozilla/5.0"
+
+{"timestamp":"2024-03-15T14:23:05Z","ip":"192.168.1.10","method":"GET","path":"/api/orders","status":500,"response_time":"250ms"}
+
+{"timestamp":"2024-03-15T14:23:06Z","ip":"192.168.1.15","method":"POST","path":"/api/payments","status":"201","response_time":"95ms"}
+
+MALFORMED LINE HERE
+
+TypeError: Cannot read properties of undefined
+
+    at processRequest (server.js:42:11)
+
+THIS IS 
+
+2024-03-15T14:23:20Z 192.168.1.200 GET /api/reports 200 3200ms
+2024-03-15T14:23:21Z 192.168.1.200 GET /api/reports 500 2800ms
+2024-03-15T14:23:22Z 192.168.1.200 GET /api/reports 503 3500ms
+2024-03-15T14:23:23Z 192.168.1.201 POST /api/login 401 150ms
+2024-03-15T14:23:24Z 192.168.1.201 POST /api/login 401 180ms
+2024-03-15T14:23:25Z 192.168.1.202 GET /api/health 200 5ms
